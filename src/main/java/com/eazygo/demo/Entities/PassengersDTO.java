@@ -6,7 +6,7 @@ import lombok.Setter;
 
 @Getter
 @Setter
-@AllArgsConstructor
+@AllArgsConstructor //Já faz os construtores da classe automaticamente
 
 public class PassengersDTO 
 {

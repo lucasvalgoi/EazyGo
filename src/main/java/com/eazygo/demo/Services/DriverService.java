@@ -9,7 +9,6 @@ import java.util.List;
 @Service
 public class DriverService 
 {
-
     // Lista mocada de passageiros que confirmaram presença hoje
     private final List<PassengersDTO> confirmedList = new ArrayList<>();
 

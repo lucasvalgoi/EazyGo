@@ -14,7 +14,6 @@ import java.util.List;
 @RequestMapping("/api/drivers")
 public class DriverController 
 {
-
     @Autowired
     private DriverService driverService;
 
